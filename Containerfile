@@ -19,7 +19,7 @@ ARG UPSTREAM_JQ=".tag_name"
 # FreeBSD base dev packages needed for pkg-config: openssl, zlib, xz (lzma), bzip2
 RUN pkg update && pkg install -y \
     jq \
-    node22 npm-node22 \
+    node24 npm-node24 \
     git-lite gmake pkgconf \
     FreeBSD-clang FreeBSD-clibs-dev \
     FreeBSD-openssl-dev FreeBSD-zlib-dev FreeBSD-xz-dev FreeBSD-bzip2-dev \
@@ -29,7 +29,7 @@ RUN pkg update && pkg install -y \
     libheif \
     libraw \
     webp \
-    && pkg clean -ay
+    && pkg clean -ay && rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
 # Set up compiler symlinks for node-gyp
 RUN ln -sf /usr/bin/clang++ /usr/bin/c++ && \
@@ -115,7 +115,7 @@ RUN mkdir -p /app/geodata && \
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
-ARG PACKAGES="node22 vips jellyfin-ffmpeg p5-Image-ExifTool p5-IO-Compress-Brotli libheif libraw webp postgresql18-client libva-utils jq gzip"
+ARG PACKAGES="node24 vips jellyfin-ffmpeg p5-Image-ExifTool p5-IO-Compress-Brotli libheif libraw webp postgresql18-client libva-utils jq gzip"
 ARG UPSTREAM_URL="https://api.github.com/repos/immich-app/immich/releases/latest"
 ARG UPSTREAM_JQ=".tag_name"
 ARG HEALTHCHECK_ENDPOINT="http://localhost:2283/api/server-info/ping"
