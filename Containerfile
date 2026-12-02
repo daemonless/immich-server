@@ -145,15 +145,12 @@ RUN case "${FREEBSD_ARCH}" in \
         amd64) ARCH_PACKAGES="libva-intel-media-driver mesa-dri" ;; \
         *)     ARCH_PACKAGES="" ;; \
     esac && \
+    pkg-slim enable && \
     pkg update && \
     pkg install -y ${PACKAGES} ${ARCH_PACKAGES} && \
     mkdir -p /app && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* && \
-    find /usr/local -name '*.a' -delete && \
-    rm -rf /usr/local/share/doc /usr/local/share/man /usr/local/include /usr/local/llvm19/include /usr/local/llvm19/bin && \
-    rm -rf /usr/local/libexec/gcc14 /usr/local/bin/*-portbld-freebsd* /usr/local/*-portbld-freebsd* && \
-    rm -f /usr/local/lib/libopcodes* /usr/local/lib/libbfd*
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite
 
 # Link jellyfin-ffmpeg (HDR tonemapping) to default ffmpeg paths
 RUN ln -sf /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg  /usr/local/bin/ffmpeg && \
