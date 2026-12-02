@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-19T05:43:16Z",
+  "generated": "2026-12-02T11:44:13Z",
   "image": "immich-server",
   "tags": {
     "latest-aarch64": {
       "app_version": "v3.4.2",
       "arch": "aarch64",
-      "generated": "2026-11-19T05:41:48Z",
+      "generated": "2026-12-02T11:41:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -84,7 +84,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -112,7 +112,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -154,14 +154,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -175,7 +175,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -196,7 +196,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -231,7 +231,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -245,7 +245,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -259,7 +259,7 @@
               "APACHE20"
             ],
             "name": "ImageMagick7",
-            "version": "7.1.2.34"
+            "version": "7.1.2.36_1"
           },
           {
             "licenses": [
@@ -280,7 +280,7 @@
               "BSD2CLAUSE"
             ],
             "name": "aom",
-            "version": "3.15.3"
+            "version": "3.15.3_1"
           },
           {
             "licenses": [
@@ -316,7 +316,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -330,7 +330,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -367,7 +367,7 @@
               "CUPS"
             ],
             "name": "cups",
-            "version": "2.4.20"
+            "version": "2.4.20_1"
           },
           {
             "licenses": [
@@ -381,14 +381,14 @@
               "BSD2CLAUSE"
             ],
             "name": "dav1d",
-            "version": "1.5.4_1"
+            "version": "1.5.5"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "dbus",
-            "version": "1.16.2_4,1"
+            "version": "1.16.4_1,1"
           },
           {
             "licenses": [
@@ -396,6 +396,13 @@
             ],
             "name": "dbus-glib",
             "version": "0.116"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -417,7 +424,7 @@
               "LGPL3+"
             ],
             "name": "ffmpeg",
-            "version": "9.0.2_3,1"
+            "version": "9.0.2_4,1"
           },
           {
             "licenses": [
@@ -537,7 +544,7 @@
               "GPLv3+"
             ],
             "name": "gnutls",
-            "version": "3.8.13"
+            "version": "3.8.14"
           },
           {
             "licenses": [
@@ -615,7 +622,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -664,7 +672,7 @@
               "ZLIB"
             ],
             "name": "jpeg-turbo",
-            "version": "3.1.4.1"
+            "version": "3.2.1"
           },
           {
             "licenses": [
@@ -685,14 +693,14 @@
               "MIT"
             ],
             "name": "lcms2",
-            "version": "2.19.1"
+            "version": "2.20"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.2.0"
+            "version": "4.3.0"
           },
           {
             "licenses": [
@@ -826,7 +834,7 @@
               "BSD2CLAUSE"
             ],
             "name": "libaec",
-            "version": "1.1.7"
+            "version": "1.1.8"
           },
           {
             "licenses": [
@@ -945,7 +953,7 @@
               "MIT"
             ],
             "name": "libfontenc",
-            "version": "1.1.9"
+            "version": "1.1.10"
           },
           {
             "licenses": [
@@ -983,7 +991,7 @@
               "LGPL3+"
             ],
             "name": "libheif",
-            "version": "1.23.6"
+            "version": "1.23.7"
           },
           {
             "licenses": [
@@ -1012,7 +1020,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libjxl",
-            "version": "0.12.0"
+            "version": "0.13.0"
           },
           {
             "licenses": [
@@ -1043,28 +1051,28 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.11.1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.70.0"
+            "version": "1.71.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp3",
-            "version": "1.18.0"
+            "version": "1.19.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libngtcp2",
-            "version": "1.25.0"
+            "version": "1.26.0"
           },
           {
             "licenses": [
@@ -1078,7 +1086,7 @@
               "BSD3CLAUSE"
             ],
             "name": "libopenmpt",
-            "version": "0.8.9"
+            "version": "0.8.10"
           },
           {
             "licenses": [
@@ -1121,7 +1129,7 @@
               "CDDL"
             ],
             "name": "libraw",
-            "version": "0.22.2"
+            "version": "0.22.3"
           },
           {
             "licenses": [
@@ -1291,7 +1299,7 @@
               "GPLv2+"
             ],
             "name": "libwmf",
-            "version": "0.2.16"
+            "version": "0.2.17"
           },
           {
             "licenses": [
@@ -1347,7 +1355,7 @@
               "MIT"
             ],
             "name": "llhttp",
-            "version": "9.4.3"
+            "version": "9.4.4"
           },
           {
             "licenses": [
@@ -1437,7 +1445,7 @@
               "MIT"
             ],
             "name": "node22",
-            "version": "22.23.4"
+            "version": "22.23.5"
           },
           {
             "licenses": [
@@ -1451,14 +1459,14 @@
               "MPL20"
             ],
             "name": "nspr",
-            "version": "4.39"
+            "version": "4.41"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "nss",
-            "version": "3.133"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -1493,7 +1501,7 @@
               "BSD3CLAUSE"
             ],
             "name": "openexr",
-            "version": "3.4.17"
+            "version": "3.4.18_1"
           },
           {
             "licenses": [
@@ -1514,7 +1522,7 @@
               "BSD2CLAUSE"
             ],
             "name": "openjph",
-            "version": "0.32.0"
+            "version": "0.33.0"
           },
           {
             "licenses": [
@@ -1528,7 +1536,7 @@
               "BSD3CLAUSE"
             ],
             "name": "p11-kit",
-            "version": "0.26.5_1"
+            "version": "0.26.6"
           },
           {
             "licenses": [
@@ -1601,7 +1609,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.0"
+            "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -1612,7 +1627,7 @@
           },
           {
             "licenses": [
-              "Libpng"
+              "libpng-2.0"
             ],
             "name": "png",
             "version": "1.6.59_1"
@@ -1652,7 +1667,7 @@
               "PostgreSQL"
             ],
             "name": "postgresql18-client",
-            "version": "18.6"
+            "version": "18.7"
           },
           {
             "licenses": [
@@ -1689,7 +1704,7 @@
               "MPL11"
             ],
             "name": "py312-pycairo",
-            "version": "1.29.1"
+            "version": "1.29.2"
           },
           {
             "licenses": [
@@ -1717,7 +1732,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -1760,7 +1775,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.1.0"
+            "version": "5.1.1"
           },
           {
             "licenses": [
@@ -1832,7 +1847,7 @@
               "LGPL21"
             ],
             "name": "vips",
-            "version": "8.18.7_1"
+            "version": "8.18.7_2"
           },
           {
             "licenses": [
@@ -4986,11 +5001,6 @@
             "version": "3.58.0"
           },
           {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
             "name": "numpy",
             "purl": "",
             "version": "2.4.6"
@@ -5003,7 +5013,7 @@
           {
             "name": "pycairo",
             "purl": "",
-            "version": "1.29.1"
+            "version": "1.29.2"
           },
           {
             "name": "setuptools",
@@ -5017,15 +5027,15 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 263,
+        "freebsd": 265,
         "go": 0,
         "java": 0,
         "node": 615,
         "php": 0,
-        "python": 6,
+        "python": 5,
         "ruby": 0,
         "rust": 0,
-        "total": 884
+        "total": 885
       }
     }
   }
