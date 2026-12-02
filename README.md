@@ -18,10 +18,7 @@ Self-hosted photo and video backup and management server with web UI, mobile syn
 | **Source** | [https://github.com/immich-app/immich](https://github.com/immich-app/immich) |
 | **Website** | [https://immich.app/](https://immich.app/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+This image is part of the [Immich Stack](https://daemonless.io/images/immich).
 
 ## Parameters
 
@@ -52,7 +49,10 @@ Self-hosted photo and video backup and management server with web UI, mobile syn
 |------|----------|-------------|
 | `2283` | TCP | Web UI/API |
 
-This image is part of the [Immich Stack](https://daemonless.io/images/immich).
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
