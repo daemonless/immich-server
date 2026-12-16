@@ -53,10 +53,11 @@ This image is part of the [Immich Stack](https://daemonless.io/images/immich).
 | Tag | Description | Best For |
 | :--- | :--- | :--- |
 | `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `beta` | **Upstream Binary**. Built from official release. | Alternative build. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
-**Base:** FreeBSD 15.1
+**Base:** FreeBSD 15
 
 ---
 
