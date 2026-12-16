@@ -4,11 +4,12 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1-latest
+ARG BASE_VERSION=15-latest
 ARG UPSTREAM_URL="https://api.github.com/repos/immich-app/immich/releases/latest"
+ARG LINUX_IMMICH_TAG=release
 
 # Pull Linux image for pre-built corePlugin WASM (extism-js has no FreeBSD release)
-FROM --platform=linux/amd64 ghcr.io/immich-app/immich-server:release AS linux-immich
+FROM --platform=linux/amd64 ghcr.io/immich-app/immich-server:${LINUX_IMMICH_TAG} AS linux-immich
 
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
 
@@ -21,9 +22,11 @@ RUN pkg update && pkg install -y \
     jq \
     node24 npm-node24 \
     git-lite gmake pkgconf \
-    FreeBSD-clang FreeBSD-clibs-dev \
+    FreeBSD-clang FreeBSD-clibs-dev FreeBSD-clang-dev FreeBSD-utilities-dev \
+    FreeBSD-libexecinfo-dev FreeBSD-runtime-dev \
     FreeBSD-openssl-dev FreeBSD-zlib-dev FreeBSD-xz-dev FreeBSD-bzip2-dev \
     python3 \
+    rust nasm \
     vips \
     p5-Image-ExifTool \
     libheif \
@@ -72,15 +75,20 @@ WORKDIR /build
 # sharp before the FreeBSD build below exists, so leave that project out.
 RUN pnpm install --frozen-lockfile --filter '!immich-web' && \
     SHARP_DIR=$(find /build/node_modules/.pnpm -name 'sharp' -type d -path '*/node_modules/sharp' | head -1) && \
-    if ! grep -q 'UHDR' "$SHARP_DIR/src/common.h"; then \
-      sed -i '' 's/VIPS,/VIPS, UHDR,/' "$SHARP_DIR/src/common.h" && \
-      sed -i '' 's/{ "VipsForeignLoadJpegFile"/{ "VipsForeignLoadUhdrFile", ImageType::UHDR },\n    { "VipsForeignLoadUhdrBuffer", ImageType::UHDR },\n    { "VipsForeignLoadJpegFile"/' "$SHARP_DIR/src/common.cc"; \
-    fi && \
-    sed -i '' 's/VIPS_MICRO_VERSION < [0-9]*/VIPS_MICRO_VERSION < 0/' "$SHARP_DIR/src/common.h" && \
-    cd "$SHARP_DIR/src" && SHARP_FORCE_GLOBAL_LIBVIPS=true PYTHON=/usr/local/bin/python3 node-gyp rebuild
+    if [ -n "$SHARP_DIR" ] && [ -f "$SHARP_DIR/src/common.h" ]; then \
+      if ! grep -q 'UHDR' "$SHARP_DIR/src/common.h"; then \
+        sed -i '' 's/VIPS,/VIPS, UHDR,/' "$SHARP_DIR/src/common.h" && \
+        sed -i '' 's/{ "VipsForeignLoadJpegFile"/{ "VipsForeignLoadUhdrFile", ImageType::UHDR },\n    { "VipsForeignLoadUhdrBuffer", ImageType::UHDR },\n    { "VipsForeignLoadJpegFile"/' "$SHARP_DIR/src/common.cc"; \
+      fi && \
+      sed -i '' 's/VIPS_MICRO_VERSION < [0-9]*/VIPS_MICRO_VERSION < 0/' "$SHARP_DIR/src/common.h" && \
+      (cd "$SHARP_DIR/src" && SHARP_FORCE_GLOBAL_LIBVIPS=true PYTHON=/usr/local/bin/python3 node-gyp rebuild); \
+    fi
 
-# Build server and SDKs
-RUN if [ -d "packages/plugin-sdk" ]; then \
+# Build server and SDKs (plus native-core addon added in Immich v4.0+)
+RUN if [ -d "native/crates/native_core_node" ]; then \
+      pnpm --filter @immich/native-core build; \
+    fi && \
+    if [ -d "packages/plugin-sdk" ]; then \
       pnpm --filter @immich/sdk --filter @immich/plugin-sdk --filter immich build; \
     else \
       pnpm --filter @immich/sdk --filter immich build; \
@@ -90,8 +98,21 @@ RUN if [ -d "packages/plugin-sdk" ]; then \
 RUN pnpm deploy --filter immich --prod /app && \
     SHARP_BUILD=$(find /build/node_modules/.pnpm -name 'sharp-freebsd-*.node' -path '*/src/build/Release/*' | head -1) && \
     SHARP_DEST=$(find /app/node_modules/.pnpm -name 'sharp' -type d -path '*/node_modules/sharp' | head -1) && \
-    mkdir -p "$SHARP_DEST/src/build/Release" && \
-    cp "$SHARP_BUILD" "$SHARP_DEST/src/build/Release/"
+    if [ -n "$SHARP_BUILD" ] && [ -n "$SHARP_DEST" ]; then \
+      mkdir -p "$SHARP_DEST/src/build/Release" && \
+      cp "$SHARP_BUILD" "$SHARP_DEST/src/build/Release/"; \
+    fi && \
+    WALKRS_DEST=$(find /app/node_modules/.pnpm -name 'walkrs' -type d -path '*/node_modules/@immich/walkrs' | head -1) && \
+    if [ -n "$WALKRS_DEST" ]; then \
+      WALKRS_VER=$(jq -r .version "$WALKRS_DEST/package.json") && \
+      case "$(uname -m)" in arm64|aarch64) WALKRS_ARCH=arm64 ;; *) WALKRS_ARCH=x64 ;; esac && \
+      if [ ! -f "$WALKRS_DEST/dist/walkrs.freebsd-${WALKRS_ARCH}.node" ]; then \
+        git clone --depth 1 --branch "walkrs-v${WALKRS_VER}" https://github.com/immich-app/walkrs.git /tmp/walkrs && \
+        cargo build --manifest-path /tmp/walkrs/Cargo.toml --release && \
+        cp /tmp/walkrs/target/release/libwalkrs.so "$WALKRS_DEST/dist/walkrs.freebsd-${WALKRS_ARCH}.node" && \
+        rm -rf /tmp/walkrs; \
+      fi; \
+    fi
 
 # Copy pre-built web UI and corePlugin from Linux image
 # The web UI is platform-independent static assets; copying it avoids heavy
