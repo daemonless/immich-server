@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T22:52:41Z",
+  "generated": "2026-12-19T11:01:30Z",
   "image": "immich-server",
   "tags": {
     "beta-aarch64": {
-      "app_version": "v4.0.0-rc.3",
+      "app_version": "v4.0.0",
       "arch": "aarch64",
-      "generated": "2026-12-16T22:50:06Z",
+      "generated": "2026-12-19T10:59:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -359,7 +359,7 @@
               "MIT"
             ],
             "name": "corepack",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "licenses": [
@@ -374,7 +374,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -500,7 +500,7 @@
               "AGPLv3"
             ],
             "name": "ghostscript10",
-            "version": "10.08.0_1"
+            "version": "10.08.1"
           },
           {
             "licenses": [
@@ -515,6 +515,17 @@
             ],
             "name": "glib",
             "version": "2.88.3_1,2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE",
+              "MIT",
+              "APACHE20",
+              "GPLv3+",
+              "BSD3CLAUSE"
+            ],
+            "name": "glslang",
+            "version": "16.7.0_1"
           },
           {
             "licenses": [
@@ -629,11 +640,10 @@
           },
           {
             "licenses": [
-              "MIT",
-              "GPLv2+"
+              "GPL-2.0-or-later"
             ],
             "name": "hwdata",
-            "version": "0.413,1"
+            "version": "0.414,1"
           },
           {
             "licenses": [
@@ -678,7 +688,7 @@
               "GPLv2+"
             ],
             "name": "jellyfin-ffmpeg",
-            "version": "8.1.3.2"
+            "version": "8.1.3.2_1"
           },
           {
             "licenses": [
@@ -701,7 +711,7 @@
               "LGPL20+"
             ],
             "name": "lame",
-            "version": "4.0_1"
+            "version": "4.1"
           },
           {
             "licenses": [
@@ -715,7 +725,7 @@
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -976,7 +986,7 @@
               "GPLv2+"
             ],
             "name": "libgcrypt",
-            "version": "1.12.4_1"
+            "version": "1.12.5"
           },
           {
             "licenses": [
@@ -999,14 +1009,14 @@
               "GPLv2"
             ],
             "name": "libgpg-error",
-            "version": "1.61_1"
+            "version": "1.62"
           },
           {
             "licenses": [
               "LGPL3+"
             ],
             "name": "libheif",
-            "version": "1.23.7_1"
+            "version": "1.23.7_2"
           },
           {
             "licenses": [
@@ -1044,7 +1054,7 @@
               "LGPL3"
             ],
             "name": "libksba",
-            "version": "1.9.1"
+            "version": "1.9.2"
           },
           {
             "licenses": [
@@ -1250,7 +1260,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -1335,7 +1345,7 @@
               "MIT"
             ],
             "name": "libxkbcommon",
-            "version": "1.13.2_1"
+            "version": "1.13.3"
           },
           {
             "licenses": [
@@ -1370,7 +1380,7 @@
               "MIT"
             ],
             "name": "llhttp",
-            "version": "9.4.4_1"
+            "version": "9.5.0"
           },
           {
             "licenses": [
@@ -1410,7 +1420,7 @@
               "MIT"
             ],
             "name": "mesa-libs",
-            "version": "26.2.2_1"
+            "version": "26.2.2_2"
           },
           {
             "licenses": [
@@ -1445,7 +1455,7 @@
               "LGPL21"
             ],
             "name": "mpg123",
-            "version": "1.33.7_1"
+            "version": "1.34.0"
           },
           {
             "licenses": [
@@ -1467,7 +1477,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
@@ -1488,7 +1498,7 @@
               "MPL20"
             ],
             "name": "nss",
-            "version": "3.134_1"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1581,14 +1591,14 @@
               "GPLv1+"
             ],
             "name": "p5-Image-ExifTool",
-            "version": "13.55"
+            "version": "13.66"
           },
           {
             "licenses": [
               "LGPL21+"
             ],
             "name": "pango",
-            "version": "1.58.2_1"
+            "version": "1.59.0"
           },
           {
             "licenses": [
@@ -1718,7 +1728,7 @@
               "APACHE20"
             ],
             "name": "py312-packaging",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "licenses": [
@@ -1782,7 +1792,7 @@
               "APACHE20"
             ],
             "name": "shaderc",
-            "version": "2026.4_1"
+            "version": "2026.5"
           },
           {
             "licenses": [
@@ -1797,14 +1807,14 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.1.1"
+            "version": "5.4.1"
           },
           {
             "licenses": [
               "ISCL"
             ],
             "name": "sndio",
-            "version": "1.10.0_1"
+            "version": "1.11.0"
           },
           {
             "licenses": [
@@ -1818,14 +1828,14 @@
               "APACHE20"
             ],
             "name": "spirv-tools",
-            "version": "2026.4"
+            "version": "2026.5"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -1869,7 +1879,7 @@
               "LGPL21"
             ],
             "name": "vips",
-            "version": "8.18.7_3"
+            "version": "8.19.0"
           },
           {
             "licenses": [
@@ -1933,7 +1943,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -2012,12 +2022,12 @@
           {
             "name": "@futo-org/backups-api-client",
             "purl": "",
-            "version": "1.36.0"
+            "version": "1.39.1"
           },
           {
             "name": "@futo-org/backups-orchestrator-api",
             "purl": "",
-            "version": "1.36.0"
+            "version": "1.39.1"
           },
           {
             "name": "@futo-org/restic-wrapper",
@@ -3002,7 +3012,7 @@
           {
             "name": "corepack",
             "purl": "",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "name": "cors",
@@ -3267,12 +3277,12 @@
           {
             "name": "exiftool-vendored",
             "purl": "",
-            "version": "39.4.0"
+            "version": "39.6.0"
           },
           {
             "name": "exiftool-vendored.pl",
             "purl": "",
-            "version": "13.64.0"
+            "version": "13.69.0"
           },
           {
             "name": "expand-template",
@@ -3467,7 +3477,7 @@
           {
             "name": "helmet",
             "purl": "",
-            "version": "8.3.0"
+            "version": "9.0.0"
           },
           {
             "name": "html-to-text",
@@ -3502,7 +3512,7 @@
           {
             "name": "immich",
             "purl": "",
-            "version": "4.0.0-rc.3"
+            "version": "4.0.0"
           },
           {
             "name": "import-fresh",
@@ -5000,7 +5010,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "name": "pycairo",
@@ -5019,7 +5029,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 268,
+        "freebsd": 269,
         "go": 0,
         "java": 0,
         "node": 609,
@@ -5027,13 +5037,13 @@
         "python": 5,
         "ruby": 0,
         "rust": 0,
-        "total": 882
+        "total": 883
       }
     },
     "latest-aarch64": {
-      "app_version": "v3.4.3",
+      "app_version": "v4.0.0",
       "arch": "aarch64",
-      "generated": "2026-12-16T22:50:01Z",
+      "generated": "2026-12-19T10:58:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5387,7 +5397,7 @@
               "MIT"
             ],
             "name": "corepack",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "licenses": [
@@ -5402,7 +5412,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -5528,7 +5538,7 @@
               "AGPLv3"
             ],
             "name": "ghostscript10",
-            "version": "10.08.0_1"
+            "version": "10.08.1"
           },
           {
             "licenses": [
@@ -5543,6 +5553,17 @@
             ],
             "name": "glib",
             "version": "2.88.3_1,2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE",
+              "MIT",
+              "APACHE20",
+              "GPLv3+",
+              "BSD3CLAUSE"
+            ],
+            "name": "glslang",
+            "version": "16.7.0_1"
           },
           {
             "licenses": [
@@ -5657,11 +5678,10 @@
           },
           {
             "licenses": [
-              "MIT",
-              "GPLv2+"
+              "GPL-2.0-or-later"
             ],
             "name": "hwdata",
-            "version": "0.413,1"
+            "version": "0.414,1"
           },
           {
             "licenses": [
@@ -5706,7 +5726,7 @@
               "GPLv2+"
             ],
             "name": "jellyfin-ffmpeg",
-            "version": "8.1.3.2"
+            "version": "8.1.3.2_1"
           },
           {
             "licenses": [
@@ -5729,7 +5749,7 @@
               "LGPL20+"
             ],
             "name": "lame",
-            "version": "4.0_1"
+            "version": "4.1"
           },
           {
             "licenses": [
@@ -5743,7 +5763,7 @@
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -6004,7 +6024,7 @@
               "GPLv2+"
             ],
             "name": "libgcrypt",
-            "version": "1.12.4_1"
+            "version": "1.12.5"
           },
           {
             "licenses": [
@@ -6027,14 +6047,14 @@
               "GPLv2"
             ],
             "name": "libgpg-error",
-            "version": "1.61_1"
+            "version": "1.62"
           },
           {
             "licenses": [
               "LGPL3+"
             ],
             "name": "libheif",
-            "version": "1.23.7_1"
+            "version": "1.23.7_2"
           },
           {
             "licenses": [
@@ -6072,7 +6092,7 @@
               "LGPL3"
             ],
             "name": "libksba",
-            "version": "1.9.1"
+            "version": "1.9.2"
           },
           {
             "licenses": [
@@ -6278,7 +6298,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -6363,7 +6383,7 @@
               "MIT"
             ],
             "name": "libxkbcommon",
-            "version": "1.13.2_1"
+            "version": "1.13.3"
           },
           {
             "licenses": [
@@ -6398,7 +6418,7 @@
               "MIT"
             ],
             "name": "llhttp",
-            "version": "9.4.4_1"
+            "version": "9.5.0"
           },
           {
             "licenses": [
@@ -6438,7 +6458,7 @@
               "MIT"
             ],
             "name": "mesa-libs",
-            "version": "26.2.2_1"
+            "version": "26.2.2_2"
           },
           {
             "licenses": [
@@ -6473,7 +6493,7 @@
               "LGPL21"
             ],
             "name": "mpg123",
-            "version": "1.33.7_1"
+            "version": "1.34.0"
           },
           {
             "licenses": [
@@ -6495,7 +6515,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
@@ -6516,7 +6536,7 @@
               "MPL20"
             ],
             "name": "nss",
-            "version": "3.134_1"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -6609,14 +6629,14 @@
               "GPLv1+"
             ],
             "name": "p5-Image-ExifTool",
-            "version": "13.55"
+            "version": "13.66"
           },
           {
             "licenses": [
               "LGPL21+"
             ],
             "name": "pango",
-            "version": "1.58.2_1"
+            "version": "1.59.0"
           },
           {
             "licenses": [
@@ -6746,7 +6766,7 @@
               "APACHE20"
             ],
             "name": "py312-packaging",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "licenses": [
@@ -6810,7 +6830,7 @@
               "APACHE20"
             ],
             "name": "shaderc",
-            "version": "2026.4_1"
+            "version": "2026.5"
           },
           {
             "licenses": [
@@ -6825,14 +6845,14 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.1.1"
+            "version": "5.4.1"
           },
           {
             "licenses": [
               "ISCL"
             ],
             "name": "sndio",
-            "version": "1.10.0_1"
+            "version": "1.11.0"
           },
           {
             "licenses": [
@@ -6846,14 +6866,14 @@
               "APACHE20"
             ],
             "name": "spirv-tools",
-            "version": "2026.4"
+            "version": "2026.5"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -6897,7 +6917,7 @@
               "LGPL21"
             ],
             "name": "vips",
-            "version": "8.18.7_3"
+            "version": "8.19.0"
           },
           {
             "licenses": [
@@ -6961,7 +6981,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -7040,12 +7060,12 @@
           {
             "name": "@futo-org/backups-api-client",
             "purl": "",
-            "version": "1.18.1"
+            "version": "1.39.1"
           },
           {
             "name": "@futo-org/backups-orchestrator-api",
             "purl": "",
-            "version": "1.18.1"
+            "version": "1.39.1"
           },
           {
             "name": "@futo-org/restic-wrapper",
@@ -7073,9 +7093,14 @@
             "version": "1.1.28"
           },
           {
-            "name": "@img/colour",
+            "name": "@immich/native-core",
             "purl": "",
-            "version": "1.1.0"
+            "version": "0.0.0"
+          },
+          {
+            "name": "@immich/nestjs-standard-schema",
+            "purl": "",
+            "version": "0.1.0"
           },
           {
             "name": "@immich/plugin-sdk",
@@ -7088,6 +7113,11 @@
             "version": "0.7.0"
           },
           {
+            "name": "@immich/walkrs",
+            "purl": "",
+            "version": "0.0.17"
+          },
+          {
             "name": "@inquirer/external-editor",
             "purl": "",
             "version": "1.0.3"
@@ -7095,7 +7125,7 @@
           {
             "name": "@ioredis/commands",
             "purl": "",
-            "version": "2.0.0"
+            "version": "2.4.0"
           },
           {
             "name": "@isaacs/fs-minipass",
@@ -7155,22 +7185,22 @@
           {
             "name": "@nestjs/bull-shared",
             "purl": "",
-            "version": "12.0.0"
+            "version": "12.0.2"
           },
           {
             "name": "@nestjs/bullmq",
             "purl": "",
-            "version": "12.0.0"
+            "version": "12.0.2"
           },
           {
             "name": "@nestjs/common",
             "purl": "",
-            "version": "12.2.0"
+            "version": "12.6.3"
           },
           {
             "name": "@nestjs/core",
             "purl": "",
-            "version": "12.2.0"
+            "version": "12.6.3"
           },
           {
             "name": "@nestjs/event-emitter",
@@ -7185,32 +7215,32 @@
           {
             "name": "@nestjs/mapped-types",
             "purl": "",
-            "version": "12.0.0"
+            "version": "12.0.1"
           },
           {
             "name": "@nestjs/platform-express",
             "purl": "",
-            "version": "12.2.0"
+            "version": "12.6.3"
           },
           {
             "name": "@nestjs/platform-socket.io",
             "purl": "",
-            "version": "12.2.0"
+            "version": "12.6.3"
           },
           {
             "name": "@nestjs/schedule",
             "purl": "",
-            "version": "12.0.2"
+            "version": "12.0.4"
           },
           {
             "name": "@nestjs/swagger",
             "purl": "",
-            "version": "12.0.2"
+            "version": "12.1.3"
           },
           {
             "name": "@nestjs/websockets",
             "purl": "",
-            "version": "12.2.0"
+            "version": "12.6.3"
           },
           {
             "name": "@nodelib/fs.scandir",
@@ -7240,72 +7270,72 @@
           {
             "name": "@opentelemetry/configuration",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/context-async-hooks",
             "purl": "",
-            "version": "3.0.0"
+            "version": "3.1.1"
           },
           {
             "name": "@opentelemetry/core",
             "purl": "",
-            "version": "3.0.0"
+            "version": "3.1.1"
           },
           {
             "name": "@opentelemetry/exporter-logs-otlp-grpc",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/exporter-logs-otlp-http",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/exporter-logs-otlp-proto",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/exporter-metrics-otlp-grpc",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/exporter-metrics-otlp-http",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/exporter-metrics-otlp-proto",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/exporter-prometheus",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/exporter-trace-otlp-grpc",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/exporter-trace-otlp-http",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/exporter-trace-otlp-proto",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/exporter-zipkin",
             "purl": "",
-            "version": "3.0.0"
+            "version": "3.1.1"
           },
           {
             "name": "@opentelemetry/host-metrics",
@@ -7315,47 +7345,47 @@
           {
             "name": "@opentelemetry/instrumentation",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/instrumentation-http",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/instrumentation-ioredis",
             "purl": "",
-            "version": "0.72.0"
+            "version": "0.73.0"
           },
           {
             "name": "@opentelemetry/instrumentation-nestjs-core",
             "purl": "",
-            "version": "0.71.0"
+            "version": "0.72.1"
           },
           {
             "name": "@opentelemetry/instrumentation-pg",
             "purl": "",
-            "version": "0.77.0"
+            "version": "0.78.0"
           },
           {
             "name": "@opentelemetry/otlp-exporter-base",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/otlp-grpc-exporter-base",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/otlp-transformer",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/propagator-b3",
             "purl": "",
-            "version": "3.0.0"
+            "version": "3.1.1"
           },
           {
             "name": "@opentelemetry/redis-common",
@@ -7365,37 +7395,37 @@
           {
             "name": "@opentelemetry/resources",
             "purl": "",
-            "version": "3.0.0"
+            "version": "3.1.1"
           },
           {
             "name": "@opentelemetry/sdk-logs",
             "purl": "",
-            "version": "3.0.0"
+            "version": "3.1.1"
           },
           {
             "name": "@opentelemetry/sdk-metrics",
             "purl": "",
-            "version": "3.0.0"
+            "version": "3.1.1"
           },
           {
             "name": "@opentelemetry/sdk-node",
             "purl": "",
-            "version": "0.300.0"
+            "version": "0.301.2"
           },
           {
             "name": "@opentelemetry/sdk-trace",
             "purl": "",
-            "version": "3.0.0"
+            "version": "3.1.1"
           },
           {
             "name": "@opentelemetry/semantic-conventions",
             "purl": "",
-            "version": "1.43.0"
+            "version": "1.45.0"
           },
           {
             "name": "@opentelemetry/sql-common",
             "purl": "",
-            "version": "0.43.0"
+            "version": "0.43.1"
           },
           {
             "name": "@peculiar/asn1-android",
@@ -7475,7 +7505,7 @@
           {
             "name": "@photostructure/tz-lookup",
             "purl": "",
-            "version": "11.7.0"
+            "version": "11.8.0"
           },
           {
             "name": "@polka/url",
@@ -7530,7 +7560,7 @@
           {
             "name": "@react-email/render",
             "purl": "",
-            "version": "2.1.1"
+            "version": "2.3.1"
           },
           {
             "name": "@scarf/scarf",
@@ -7540,12 +7570,12 @@
           {
             "name": "@selderee/plugin-htmlparser2",
             "purl": "",
-            "version": "0.11.0"
+            "version": "0.12.0"
           },
           {
             "name": "@simplewebauthn/server",
             "purl": "",
-            "version": "14.0.3"
+            "version": "14.1.0"
           },
           {
             "name": "@socket.io/component-emitter",
@@ -7565,7 +7595,7 @@
           {
             "name": "@tokenizer/inflate",
             "purl": "",
-            "version": "0.4.1"
+            "version": "0.6.0"
           },
           {
             "name": "@tokenizer/token",
@@ -7620,7 +7650,7 @@
           {
             "name": "@types/node",
             "purl": "",
-            "version": "24.19.2"
+            "version": "26.6.11"
           },
           {
             "name": "@types/pg",
@@ -7645,7 +7675,7 @@
           {
             "name": "aaguids",
             "purl": "",
-            "version": "0.0.72"
+            "version": "0.0.75"
           },
           {
             "name": "abbrev",
@@ -7735,7 +7765,7 @@
           {
             "name": "async-lock",
             "purl": "",
-            "version": "1.4.1"
+            "version": "1.5.0"
           },
           {
             "name": "atomically",
@@ -7785,7 +7815,7 @@
           {
             "name": "batch-cluster",
             "purl": "",
-            "version": "19.5.0"
+            "version": "19.6.0"
           },
           {
             "name": "bcrypt",
@@ -7860,7 +7890,7 @@
           {
             "name": "bullmq",
             "purl": "",
-            "version": "6.4.0"
+            "version": "6.7.12"
           },
           {
             "name": "busboy",
@@ -7948,11 +7978,6 @@
             "version": "1.0.4"
           },
           {
-            "name": "cluster-key-slot",
-            "purl": "",
-            "version": "1.1.1"
-          },
-          {
             "name": "color-convert",
             "purl": "",
             "version": "2.0.1"
@@ -8025,7 +8050,7 @@
           {
             "name": "corepack",
             "purl": "",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "name": "cors",
@@ -8055,7 +8080,7 @@
           {
             "name": "cron-parser",
             "purl": "",
-            "version": "5.10.2"
+            "version": "5.10.7"
           },
           {
             "name": "css-tree",
@@ -8066,11 +8091,6 @@
             "name": "cssesc",
             "purl": "",
             "version": "3.0.0"
-          },
-          {
-            "name": "debounce",
-            "purl": "",
-            "version": "2.2.0"
           },
           {
             "name": "debounce-fn",
@@ -8096,6 +8116,11 @@
             "name": "deepmerge",
             "purl": "",
             "version": "4.3.1"
+          },
+          {
+            "name": "deepmerge-ts",
+            "purl": "",
+            "version": "8.0.2"
           },
           {
             "name": "defaults",
@@ -8178,11 +8203,6 @@
             "version": "1.1.1"
           },
           {
-            "name": "email-dev",
-            "purl": "",
-            "version": "0.0.7"
-          },
-          {
             "name": "emoji-regex",
             "purl": "",
             "version": "8.0.0"
@@ -8245,7 +8265,7 @@
           {
             "name": "es-toolkit",
             "purl": "",
-            "version": "1.52.0"
+            "version": "1.53.2"
           },
           {
             "name": "esbuild",
@@ -8295,12 +8315,12 @@
           {
             "name": "exiftool-vendored",
             "purl": "",
-            "version": "39.0.1"
+            "version": "39.6.0"
           },
           {
             "name": "exiftool-vendored.pl",
             "purl": "",
-            "version": "13.59.3"
+            "version": "13.69.0"
           },
           {
             "name": "expand-template",
@@ -8365,7 +8385,7 @@
           {
             "name": "file-type",
             "purl": "",
-            "version": "22.1.1"
+            "version": "22.3.0"
           },
           {
             "name": "file-uri-to-path",
@@ -8395,7 +8415,7 @@
           {
             "name": "forwarded-parse",
             "purl": "",
-            "version": "2.1.2"
+            "version": "2.2.0"
           },
           {
             "name": "fresh",
@@ -8420,7 +8440,7 @@
           {
             "name": "geo-tz",
             "purl": "",
-            "version": "8.1.10"
+            "version": "8.1.11"
           },
           {
             "name": "geobuf",
@@ -8446,11 +8466,6 @@
             "name": "github-from-package",
             "purl": "",
             "version": "0.0.0"
-          },
-          {
-            "name": "glob",
-            "purl": "",
-            "version": "13.0.6"
           },
           {
             "name": "glob-parent",
@@ -8500,12 +8515,12 @@
           {
             "name": "helmet",
             "purl": "",
-            "version": "8.3.0"
+            "version": "9.0.0"
           },
           {
             "name": "html-to-text",
             "purl": "",
-            "version": "9.0.5"
+            "version": "10.0.1"
           },
           {
             "name": "html5parser",
@@ -8515,7 +8530,7 @@
           {
             "name": "htmlparser2",
             "purl": "",
-            "version": "8.0.2"
+            "version": "10.1.0"
           },
           {
             "name": "http-errors",
@@ -8535,7 +8550,7 @@
           {
             "name": "immich",
             "purl": "",
-            "version": "3.4.3"
+            "version": "4.0.0"
           },
           {
             "name": "import-fresh",
@@ -8565,7 +8580,7 @@
           {
             "name": "ioredis",
             "purl": "",
-            "version": "6.0.0"
+            "version": "6.1.1"
           },
           {
             "name": "ipaddr.js",
@@ -8655,7 +8670,7 @@
           {
             "name": "jose",
             "purl": "",
-            "version": "6.2.13"
+            "version": "6.2.19"
           },
           {
             "name": "js-tokens",
@@ -8715,12 +8730,12 @@
           {
             "name": "kysely",
             "purl": "",
-            "version": "0.29.7"
+            "version": "0.29.9"
           },
           {
             "name": "kysely-postgres-js",
             "purl": "",
-            "version": "5.0.1"
+            "version": "5.1.0"
           },
           {
             "name": "lazystream",
@@ -8730,7 +8745,7 @@
           {
             "name": "leac",
             "purl": "",
-            "version": "0.6.0"
+            "version": "0.7.0"
           },
           {
             "name": "lilconfig",
@@ -8811,11 +8826,6 @@
             "name": "long",
             "purl": "",
             "version": "5.3.2"
-          },
-          {
-            "name": "lru-cache",
-            "purl": "",
-            "version": "11.5.3"
           },
           {
             "name": "luxon",
@@ -8910,7 +8920,7 @@
           {
             "name": "mnemonist",
             "purl": "",
-            "version": "0.40.6"
+            "version": "0.40.8"
           },
           {
             "name": "module-details-from-path",
@@ -8930,17 +8940,17 @@
           {
             "name": "msgpackr",
             "purl": "",
-            "version": "2.1.0"
+            "version": "2.1.4"
           },
           {
             "name": "msgpackr-extract",
             "purl": "",
-            "version": "3.0.4"
+            "version": "3.0.7"
           },
           {
             "name": "multer",
             "purl": "",
-            "version": "2.4.0"
+            "version": "2.5.0"
           },
           {
             "name": "mute-stream",
@@ -8985,12 +8995,12 @@
           {
             "name": "nestjs-cls",
             "purl": "",
-            "version": "7.0.1"
+            "version": "7.1.0"
           },
           {
             "name": "nestjs-kysely",
             "purl": "",
-            "version": "3.1.4"
+            "version": "3.1.5"
           },
           {
             "name": "nestjs-otel",
@@ -9001,11 +9011,6 @@
             "name": "nestjs-zod",
             "purl": "",
             "version": "5.5.0"
-          },
-          {
-            "name": "nextjs-with-tailwind",
-            "purl": "",
-            "version": "0.1.0"
           },
           {
             "name": "node-abi",
@@ -9040,7 +9045,7 @@
           {
             "name": "nodemailer",
             "purl": "",
-            "version": "10.2.1"
+            "version": "10.6.3"
           },
           {
             "name": "nopt",
@@ -9065,7 +9070,7 @@
           {
             "name": "oauth4webapi",
             "purl": "",
-            "version": "3.8.8"
+            "version": "3.8.9"
           },
           {
             "name": "object-assign",
@@ -9110,7 +9115,7 @@
           {
             "name": "openid-client",
             "purl": "",
-            "version": "6.8.8"
+            "version": "6.9.1"
           },
           {
             "name": "ora",
@@ -9130,7 +9135,7 @@
           {
             "name": "parseley",
             "purl": "",
-            "version": "0.12.1"
+            "version": "0.13.1"
           },
           {
             "name": "parseurl",
@@ -9141,11 +9146,6 @@
             "name": "path-parse",
             "purl": "",
             "version": "1.0.7"
-          },
-          {
-            "name": "path-scurry",
-            "purl": "",
-            "version": "2.0.2"
           },
           {
             "name": "path-source",
@@ -9175,7 +9175,7 @@
           {
             "name": "peberminta",
             "purl": "",
-            "version": "0.9.0"
+            "version": "0.10.0"
           },
           {
             "name": "pg",
@@ -9245,7 +9245,7 @@
           {
             "name": "postcss",
             "purl": "",
-            "version": "8.5.31"
+            "version": "8.5.34"
           },
           {
             "name": "postcss-import",
@@ -9310,7 +9310,7 @@
           {
             "name": "prettier",
             "purl": "",
-            "version": "3.9.10"
+            "version": "3.10.2"
           },
           {
             "name": "prismjs",
@@ -9405,7 +9405,7 @@
           {
             "name": "react-email",
             "purl": "",
-            "version": "6.11.3"
+            "version": "6.11.18"
           },
           {
             "name": "read-cache",
@@ -9515,7 +9515,7 @@
           {
             "name": "sanitize-filename",
             "purl": "",
-            "version": "1.6.4"
+            "version": "1.6.5"
           },
           {
             "name": "scheduler",
@@ -9525,12 +9525,12 @@
           {
             "name": "selderee",
             "purl": "",
-            "version": "0.11.0"
+            "version": "0.12.0"
           },
           {
             "name": "semver",
             "purl": "",
-            "version": "7.8.5"
+            "version": "7.8.6"
           },
           {
             "name": "send",
@@ -9551,11 +9551,6 @@
             "name": "shapefile",
             "purl": "",
             "version": "0.6.6"
-          },
-          {
-            "name": "sharp",
-            "purl": "",
-            "version": "0.35.5"
           },
           {
             "name": "side-channel",
@@ -9630,7 +9625,7 @@
           {
             "name": "source-map-js",
             "purl": "",
-            "version": "1.2.2"
+            "version": "1.3.0"
           },
           {
             "name": "split2",
@@ -9690,7 +9685,12 @@
           {
             "name": "strtok3",
             "purl": "",
-            "version": "10.4.1"
+            "version": "10.6.3"
+          },
+          {
+            "name": "structured-headers",
+            "purl": "",
+            "version": "2.1.1"
           },
           {
             "name": "stubborn-fs",
@@ -9720,7 +9720,7 @@
           {
             "name": "swagger-ui-dist",
             "purl": "",
-            "version": "5.34.0"
+            "version": "5.35.0"
           },
           {
             "name": "systeminformation",
@@ -9858,11 +9858,6 @@
             "version": "1.14.1"
           },
           {
-            "name": "tsx",
-            "purl": "",
-            "version": "4.23.15"
-          },
-          {
             "name": "tsyringe",
             "purl": "",
             "version": "4.10.0"
@@ -9920,12 +9915,12 @@
           {
             "name": "undici",
             "purl": "",
-            "version": "8.11.2"
+            "version": "8.13.1"
           },
           {
             "name": "undici-types",
             "purl": "",
-            "version": "7.24.6"
+            "version": "8.9.0"
           },
           {
             "name": "unpipe",
@@ -9956,11 +9951,6 @@
             "name": "vary",
             "purl": "",
             "version": "1.1.2"
-          },
-          {
-            "name": "vite-with-tailwind",
-            "purl": "",
-            "version": "0.0.0"
           },
           {
             "name": "wcwidth",
@@ -10058,7 +10048,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "name": "pycairo",
@@ -10077,15 +10067,15 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 268,
+        "freebsd": 269,
         "go": 0,
         "java": 0,
-        "node": 615,
+        "node": 609,
         "php": 0,
         "python": 5,
         "ruby": 0,
         "rust": 0,
-        "total": 888
+        "total": 883
       }
     }
   }
