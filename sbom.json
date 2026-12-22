@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:51:46Z",
+  "generated": "2026-12-22T08:25:46Z",
   "image": "immich-server",
   "tags": {
     "beta-amd64": {
@@ -5070,9 +5070,9 @@
       }
     },
     "latest-amd64": {
-      "app_version": "v4.0.0",
+      "app_version": "v4.0.1",
       "arch": "amd64",
-      "generated": "2026-12-19T09:40:38Z",
+      "generated": "2026-12-22T08:23:33Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -6189,7 +6189,7 @@
           },
           {
             "licenses": [
-              "BSD3CLAUSE"
+              "BSD-3-Clause"
             ],
             "name": "libopenmpt",
             "version": "0.8.10_1"
@@ -6206,7 +6206,7 @@
               "MIT"
             ],
             "name": "libpciaccess",
-            "version": "0.19"
+            "version": "0.19.1"
           },
           {
             "licenses": [
@@ -6687,7 +6687,7 @@
               "GPLv1+"
             ],
             "name": "p5-Image-ExifTool",
-            "version": "13.66"
+            "version": "13.68"
           },
           {
             "licenses": [
@@ -6701,7 +6701,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -7118,12 +7118,12 @@
           {
             "name": "@futo-org/backups-api-client",
             "purl": "",
-            "version": "1.39.1"
+            "version": "1.47.0"
           },
           {
             "name": "@futo-org/backups-orchestrator-api",
             "purl": "",
-            "version": "1.39.1"
+            "version": "1.47.0"
           },
           {
             "name": "@futo-org/restic-wrapper",
@@ -8608,7 +8608,7 @@
           {
             "name": "immich",
             "purl": "",
-            "version": "4.0.0"
+            "version": "4.0.1"
           },
           {
             "name": "import-fresh",
