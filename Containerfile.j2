@@ -89,6 +89,7 @@ RUN if [ -d "native/crates/native_core_node" ]; then \
     fi
 
 # Deploy production dependencies only
+# PIN: work around immich-app/walkrs#104 (/dev/fd ENOTDIR on FreeBSD; matches FreeBSD port www/immich)
 RUN pnpm deploy --filter immich --prod /app && \
     SHARP_BUILD=$(find /build/node_modules/.pnpm -name 'sharp-freebsd-*.node' -path '*/src/build/Release/*' | head -1) && \
     SHARP_DEST=$(find /app/node_modules/.pnpm -name 'sharp' -type d -path '*/node_modules/sharp' | head -1) && \
@@ -102,10 +103,14 @@ RUN pnpm deploy --filter immich --prod /app && \
       case "$(uname -m)" in arm64|aarch64) WALKRS_ARCH=arm64 ;; *) WALKRS_ARCH=x64 ;; esac && \
       if [ ! -f "$WALKRS_DEST/dist/walkrs.freebsd-${WALKRS_ARCH}.node" ]; then \
         git clone --depth 1 --branch "walkrs-v${WALKRS_VER}" https://github.com/immich-app/walkrs.git /tmp/walkrs && \
+        python3 -c 'import pathlib, sys; p = pathlib.Path("/tmp/walkrs/src/walk_ordered.rs"); s = p.read_text(); sys.exit(0) if "/dev/fd/" not in s else None; a, b = "#[cfg(unix)]\nfn read_dir_without_following", "#[cfg(not(unix))]\nfn read_dir_without_following"; assert a in s and b in s, "walkrs read_dir_without_following changed; update FreeBSD patch"; s = s.replace(a, "#[cfg(all(unix, not(target_os = \"freebsd\")))]\nfn read_dir_without_following", 1).replace(b, "#[cfg(any(not(unix), target_os = \"freebsd\"))]\nfn read_dir_without_following", 1); p.write_text(s)' && \
         cargo build --manifest-path /tmp/walkrs/Cargo.toml --release && \
         cp /tmp/walkrs/target/release/libwalkrs.so "$WALKRS_DEST/dist/walkrs.freebsd-${WALKRS_ARCH}.node" && \
         rm -rf /tmp/walkrs; \
-      fi; \
+      fi && \
+      mkdir -p /tmp/walkrs-check/sub && touch /tmp/walkrs-check/sub/a.jpg && \
+      (cd /app && node -e 'const { walkOrdered } = require("@immich/walkrs"); (async () => { const files = [], errors = []; for await (const b of walkOrdered({ paths: ["/tmp/walkrs-check"], extensions: [".jpg"] })) { files.push(...b.files); errors.push(...b.errors); } if (errors.length || files.length !== 1) { console.error("walkrs check failed:", { files, errors }); process.exit(1); } })()') && \
+      rm -rf /tmp/walkrs-check; \
     fi
 
 # Copy pre-built web UI and corePlugin from Linux image
