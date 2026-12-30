@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T21:54:29Z",
+  "generated": "2026-12-30T16:37:58Z",
   "image": "immich-server",
   "tags": {
     "beta-aarch64": {
       "app_version": "v4.0.1",
       "arch": "aarch64",
-      "generated": "2026-12-27T21:52:06Z",
+      "generated": "2026-12-30T16:35:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5036,7 +5036,7 @@
     "latest-aarch64": {
       "app_version": "v4.0.1",
       "arch": "aarch64",
-      "generated": "2026-12-27T21:51:59Z",
+      "generated": "2026-12-30T16:34:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
